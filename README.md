@@ -36,7 +36,4 @@
 
 ## Поддержка
 
-Годовая поддержка входит в покупку модуля. Вопросы по установке и баги —
-в [Issues](https://github.com/modivio/modivio-cdek/issues).
-
-**[Гайд по подключению СДЭК к PrestaShop](https://modivio.ru/ru/blog/kak-podklyuchit-cdek-k-prestashop/)**
+Годовая поддержка входит в покупку модуля. Вопросы по установке через систему тикетов на сайте!
